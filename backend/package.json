@@ -1,0 +1,17 @@
+{
+  "name": "backend-api-express-evenement",
+  "version": "1.0.0",
+  "description": "A backend REST API developed with ExpressJS",
+  "main": "index.mjs",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "MNS",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  }
+}

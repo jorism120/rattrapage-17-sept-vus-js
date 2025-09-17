@@ -1,0 +1,25 @@
+meta {
+  name: patch concert
+  type: http
+  seq: 4
+}
+
+patch {
+  url: http://localhost:3200/concerts/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nom": "Nom test mise à jour",
+    "date": "2025-08-10T22:00:00Z",
+    "lieu": "Lieux de test",
+    "style": "Style de test",
+    "prix": 350,
+    "description": "Description de test",
+    "artistesIds": [7, 8],
+    "capacite": 7200,
+    "statut": "planifie"
+  }
+}

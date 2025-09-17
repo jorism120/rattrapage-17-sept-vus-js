@@ -1,0 +1,26 @@
+meta {
+  name: Ajouter artiste
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:3200/artistes
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nom": "Les Rockers Fous",
+    "genre": "Rock",
+    "biographie": "Groupe de rock français formé en 2015, connu pour ses concerts énergiques et ses guitares puissantes.",
+    "origine": "Paris, France",
+    "membres": 4,
+    "albumsCount": 3,
+    "siteWeb": "https://www.lesrockersfous.com",
+    "image": "rockers-fous.jpg"
+  }
+  
+  
+}

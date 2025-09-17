@@ -1,0 +1,21 @@
+meta {
+  name: patch artiste
+  type: http
+  seq: 4
+}
+
+patch {
+  url: http://localhost:3200/artistes/2
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nom": "Les Rockers Fous Reloaded",
+    "membres": 5,
+    "albumsCount": 4,
+    "siteWeb": "https://www.rockersfous-reloaded.com"
+  }
+  
+}

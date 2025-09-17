@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nom": "Les Rockers Fous",
+    "genre": "Rock",
+    "biographie": "Groupe de rock français formé en 2015, connu pour ses concerts énergiques et ses guitares puissantes.",
+    "origine": "Paris, France",
+    "membres": 4,
+    "albumsCount": 3,
+    "siteWeb": "https://www.lesrockersfous.com",
+    "image": "rockers-fous.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Les Rockers Fous Reloaded",
+    "genre": "Rock",
+    "biographie": "Duo rock électrique spécialisé dans le rock indépendant et alternatif.",
+    "origine": "Londres, UK",
+    "membres": 5,
+    "albumsCount": 4,
+    "siteWeb": "https://www.rockersfous-reloaded.com",
+    "image": "electric-thunder.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Mountain Storm",
+    "genre": "Rock",
+    "biographie": "Groupe de rock progressif avec des influences folk et blues.",
+    "origine": "Nashville, USA",
+    "membres": 5,
+    "albumsCount": 4,
+    "siteWeb": "https://www.mountainstorm.com",
+    "image": "mountain-storm.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Sophie Martinez Quartet",
+    "genre": "Jazz",
+    "biographie": "Pianiste et compositrice de jazz moderne avec une approche contemporaine du jazz traditionnel.",
+    "origine": "New York, USA",
+    "membres": 4,
+    "albumsCount": 5,
+    "siteWeb": "https://www.sophiemartinez.com",
+    "image": "sophie-martinez.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Blue Moon Collective",
+    "genre": "Jazz",
+    "biographie": "Collectif de musiciens jazz explorant les frontières entre jazz, blues et soul.",
+    "origine": "La Nouvelle-Orléans, USA",
+    "membres": 6,
+    "albumsCount": 3,
+    "siteWeb": "https://www.bluemooncollective.com",
+    "image": "blue-moon.jpg"
+  },
+  {
+    "id": 6,
+    "nom": "DJ Cyber Nova",
+    "genre": "Electro",
+    "biographie": "DJ et producteur spécialisé dans l'electro house et la techno progressive.",
+    "origine": "Berlin, Allemagne",
+    "membres": 1,
+    "albumsCount": 2,
+    "siteWeb": "https://www.cybernova.de",
+    "image": "cyber-nova.jpg"
+  },
+  {
+    "id": 7,
+    "nom": "Neon Pulse",
+    "genre": "Electro",
+    "biographie": "Duo d'artistes électro créant des ambiances futuristes avec des synthés vintage.",
+    "origine": "Tokyo, Japon",
+    "membres": 2,
+    "albumsCount": 4,
+    "siteWeb": "https://www.neonpulse.jp",
+    "image": "neon-pulse.jpg"
+  },
+  {
+    "id": 8,
+    "nom": "Bass Revolution",
+    "genre": "Electro",
+    "biographie": "Collectif d'artistes bass music, dubstep et drum'n'bass.",
+    "origine": "Londres, UK",
+    "membres": 3,
+    "albumsCount": 1,
+    "siteWeb": "https://www.bassrevolution.co.uk",
+    "image": "bass-revolution.jpg"
+  }
+]
